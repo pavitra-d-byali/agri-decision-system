@@ -10,3 +10,4 @@ AI-powered decision support system for agriculture.
 - ML model pipeline
 - Decision engine
 ## Technology Stack
+- Python, Pandas, NumPy
