@@ -17,3 +17,4 @@ AI-powered decision support system for agriculture.
 - Historical crop data
 - Weather APIs
 ## Roadmap
+Phase 1: Model development and validation
