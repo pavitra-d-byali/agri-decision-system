@@ -1,3 +1,4 @@
 # agri-decision-system
 ## Project Overview
 AI-powered decision support system for agriculture.
+## Core Objectives
