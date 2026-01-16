@@ -15,3 +15,4 @@ AI-powered decision support system for agriculture.
 - Flask for API deployment
 ## Data Sources
 - Historical crop data
+- Weather APIs
