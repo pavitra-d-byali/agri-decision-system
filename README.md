@@ -2,3 +2,4 @@
 ## Project Overview
 AI-powered decision support system for agriculture.
 ## Core Objectives
+- Crop yield optimization
