@@ -14,3 +14,4 @@ AI-powered decision support system for agriculture.
 - Scikit-learn for ML models
 - Flask for API deployment
 ## Data Sources
+- Historical crop data
