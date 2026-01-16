@@ -11,3 +11,4 @@ AI-powered decision support system for agriculture.
 - Decision engine
 ## Technology Stack
 - Python, Pandas, NumPy
+- Scikit-learn for ML models
