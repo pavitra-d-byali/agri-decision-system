@@ -4,3 +4,4 @@ AI-powered decision support system for agriculture.
 ## Core Objectives
 - Crop yield optimization
 - Disease prediction using ML
+- Weather-based advisories
