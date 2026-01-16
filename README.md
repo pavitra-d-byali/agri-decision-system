@@ -13,3 +13,4 @@ AI-powered decision support system for agriculture.
 - Python, Pandas, NumPy
 - Scikit-learn for ML models
 - Flask for API deployment
+## Data Sources
