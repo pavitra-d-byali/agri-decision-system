@@ -7,3 +7,4 @@ AI-powered decision support system for agriculture.
 - Weather-based advisories
 ## System Components
 - Data ingestion layer
+- ML model pipeline
