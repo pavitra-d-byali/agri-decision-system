@@ -8,3 +8,4 @@ AI-powered decision support system for agriculture.
 ## System Components
 - Data ingestion layer
 - ML model pipeline
+- Decision engine
