@@ -9,3 +9,4 @@ AI-powered decision support system for agriculture.
 - Data ingestion layer
 - ML model pipeline
 - Decision engine
+## Technology Stack
